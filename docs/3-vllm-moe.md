@@ -1,4 +1,6 @@
-# 3. vLLM 融合 MoE 层（bench_hy4_vllm_moe.py）
+# 3. vLLM 融合 MoE 层
+
+> 参考代码：[code/bench_hy4_vllm_moe.py](../code/bench_hy4_vllm_moe.py)（仅供参考，口径以本文为准）
 
 ## 3.1 定位与运行环境
 

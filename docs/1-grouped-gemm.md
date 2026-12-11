@@ -1,4 +1,6 @@
-# 1. Grouped GEMM（bench_hy4_grouped_gemm.py）
+# 1. Grouped GEMM
+
+> 参考代码：[code/bench_hy4_grouped_gemm.py](../code/bench_hy4_grouped_gemm.py)（仅供参考，口径以本文为准）
 
 > 缩写说明：本文中的 GMM 即 Grouped GEMM（分组矩阵乘，Grouped MatMul），指 MoE 各本地专家按各自 token 数分组执行的 FC1 / FC2 GEMM。
 

@@ -1,4 +1,6 @@
-# 2. DeepEP dispatch / combine（bench_hy4_ep.py）
+# 2. DeepEP dispatch / combine
+
+> 参考代码：[code/bench_hy4_ep.py](../code/bench_hy4_ep.py)（仅供参考，口径以本文为准）
 
 ## 2.1 运行环境与测试命令
 

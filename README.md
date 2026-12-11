@@ -1,4 +1,4 @@
-# Hy4bench
+# kernelBench-hy4
 
 MoE 层测试规范：Grouped GEMM（GMM）、DeepEP dispatch / combine、vLLM 融合 MoE 层。
 配置为 hidden 6144、256 个路由专家、top-8、moe_intermediate 2048，专家权重 MXFP4、激活 FP8 动态量化。
